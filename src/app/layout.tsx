@@ -36,6 +36,12 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${made.variable} h-full antialiased`}>
+      <head>
+        <meta
+          name="business-profile-verification"
+          content="uaOBiqy9KaviRg90w-h9vfYsP-U6Ur3W_7UTbdDL4HM"
+        />
+      </head>
       <body className="flex min-h-full flex-col">
         <CartProvider>{children}</CartProvider>
       </body>
